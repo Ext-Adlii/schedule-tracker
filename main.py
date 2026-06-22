@@ -20,6 +20,7 @@ def main():
     # Load existing schedule data from the file, or start empty if the file is missing.
     schedule_data = schedule.load_schedule(filename)
 
+    #While loop to keep the program running until the user decides to exit.
     while True:
         display_menu()
         choice = input("Enter your choice: ")
